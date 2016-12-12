@@ -219,7 +219,7 @@ Alunperin luokka sisälsi toisteista koodia (duplicated code):
 
 Molemmista näistä on päästy eroon. Linnun etsivä logiikka on eriytetty omaan metodiin _haeLintu_. Metodi hyödyntää jälleen Java 8:n ominaisuuksia.
 
-Reittien vertailuun perustuvien metodien yhteinen osa on eriytetty omaksi metodiksi _ ensimmainenKriteerilla(Comparator<Lintu> verailu)_ joka saa parametrikseen vertailun suorittavan olion.
+Reittien vertailuun perustuvien metodien yhteinen osa on eriytetty omaksi metodiksi _ensimmainenKriteerilla(Comparator<Lintu> verailu)_ joka saa parametrikseen vertailun suorittavan olion.
 
 Vertailuoliot on helppo luoda Java 8:lla:
 
