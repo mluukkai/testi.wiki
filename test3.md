@@ -151,9 +151,9 @@ public class Lintu {
 }
 ```
 
-Lintu siis _tuntee_ reittinsä ja lajinsa ja molemmat ovat omia olioitaan. Kun linnulle lisätään uusia sijaintipisteitä, lisää se piteet reittioliolleen. Kun linnulta kysytään esim. sen matkustamaa matkaa, kysyy lintu matkan pituuden reittioliolta.
+Lintu siis _tuntee_ reittinsä ja lajinsa ja molemmat ovat omia olioitaan. Kun linnulle lisätään uusia sijaintipisteitä, lisää se reittioliolleen. Kun linnulta kysytään esim. sen matkustamaa matkaa, kysyy lintu matkan pituuden reittioliolta.
 
-Nyt lintu noudattaa single responsibility -periaatetta. 
+Nyt lintu ja sen osana olevat oliot noudattavat single responsibility -periaatetta. 
 
 Luokka seuranta on kokenut muutaman uudistuksen: 
 
