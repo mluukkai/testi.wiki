@@ -56,7 +56,7 @@ public class Piste {
 
 Kahden pisteen välisen etäisyden laskeminen kuuluu loogisesti luokan vastuisiin.
 
-Alunperin lintu siis muisti kaikki ne pisteet joissa se oli ollut. Lintu myös sisälsi logiikan, jolla selvitettiin esim. etäläisin paikka, missä lintu on käyty. Eriytetään tämä vastuu linnulta omaan luokkaan _Reitti_, joka nimensä mukaisesti vastaa siitä reitistä, jonka lintu on lentänyt:
+Alunperin lintu siis muisti kaikki ne pisteet joissa se oli ollut. Lintu myös sisälsi logiikan, jolla selvitettiin esim. etäläisin paikka, missä lintu on käynyt. Eriytetään tämä vastuu linnulta omaan luokkaan _Reitti_, joka nimensä mukaisesti vastaa siitä reitistä, jonka lintu on lentänyt:
 
 ```java
 public class Reitti {
